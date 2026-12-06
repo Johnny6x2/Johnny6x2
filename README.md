@@ -16,7 +16,3 @@
 ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Johnny6x2&theme=darcula&hide_border=false&include_all_commits=true&count_private=true)<br/>
