@@ -94,7 +94,7 @@ if PHASE not in ("dawn", "day", "sunset", "night"):
 SKY = {"dawn":   (["#4a5a9a","#9a86b8","#f2a7a0","#ffd9a0"], "#7d7fae", "#5f6b7a", "#3d3f63", "#ffffff", "#f4ecff"),
        "day":    (["#4aa3e8","#7cc0f0","#aedcf6","#e3f4fb"], "#4f9fd0", "#6f9a5c", "#5b6478", "#0b1f3a", "#17385f"),
        "sunset": (["#2d2a66","#8a4a86","#e8705f","#ffc064"], "#8a5578", "#4d4358", "#33294a", "#ffffff", "#ffe6d6"),
-       "night":  (["#060920","#161d4e","#27306e","#4a3f72"], "#20254f", "#252c5c", "#171a3a", "#ffffff", "#c3caf5")}
+       "night":  (["#060920","#161d4e","#27306e","#4a3f72"], "#20254f", "#3b4380", "#171a3a", "#ffffff", "#c3caf5")}
 SK, RIVER, HILL, GROUND, TITLE, SUB = SKY[PHASE]
 LIT = PHASE != "day"
 sm=[sum(C[max(0,i-2):i+3])/len(C[max(0,i-2):i+3]) for i in range(52)]
