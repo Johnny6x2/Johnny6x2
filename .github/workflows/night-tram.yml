@@ -21,7 +21,6 @@ jobs:
           python-version: "3.12"
       - name: Draw Night Tram and Commit Metro
         run: |
-          python generate.py
           python metro.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
