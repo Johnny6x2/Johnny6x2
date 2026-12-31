@@ -1,4 +1,4 @@
-<img src="assets/t-hero.svg?v=2" width="100%" alt="A yellow Lisbon tram crossing the city at night, over hills shaped by my weekly activity">
-<img src="assets/t-about.svg" width="100%" alt="About me and my GitHub numbers">
-<img src="assets/t-board.svg" width="100%" alt="Departures board of my projects">
-<img src="assets/t-route.svg" width="100%" alt="Route map of my contributions per month">
+<img src="assets/m-map.svg" width="100%" alt="Metro map of my projects and monthly activity">
+<img src="assets/m-about.svg" width="100%" alt="About me and my GitHub numbers">
+<img src="assets/m-stations.svg" width="100%" alt="My projects as metro stations">
+<img src="assets/m-time.svg" width="100%" alt="My daily activity over the last 26 weeks">
